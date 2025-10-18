@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}Add Doctor{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm p-4 mt-4 bg-light rounded">
+            <h2 class="text-center mb-4">Add New Doctor</h2>
+            <form method="POST">
+                <div class="mb-3">
+                    <label for="did" class="form-label">Doctor ID</label>
+                    <input type="number" class="form-control" id="did" name="did" required>
+                </div>
+                <div class="mb-3">
+                    <label for="dname" class="form-label">Doctor Name</label>
+                    <input type="text" class="form-control" id="dname" name="dname" required>
+                </div>
+                <div class="mb-3">
+                    <label for="ddept" class="form-label">Department / Specialisation</label>
+                    <input type="text" class="form-control" id="ddept" name="ddept" required>
+                </div>
+                <div class="mb-3">
+                    <label for="dage" class="form-label">Age</label>
+                    <input type="number" class="form-control" id="dage" name="dage" required>
+                </div>
+                <div class="mb-3">
+                    <label for="dsalary" class="form-label">Monthly Salary</label>
+                    <input type="number" class="form-control" id="dsalary" name="dsalary" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+    <i class="bi bi-person-badge"></i> Add Doctor
+</button>
+            </form>
+<a href="/" class="btn btn-outline-secondary w-100 mt-3">
+    <i class="bi bi-arrow-left"></i> Back
+</a>        </div>
+    </div>
+</div>
+{% endblock %}
