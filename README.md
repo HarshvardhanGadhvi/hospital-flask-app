@@ -56,7 +56,7 @@ Hospital_App/
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/username/hospital-flask-app.git
+git clone https://github.com/HarshvardhanGadhvi/hospital-flask-app.git
 cd hospital-flask-app
 
     Create a virtual environment (recommended):
